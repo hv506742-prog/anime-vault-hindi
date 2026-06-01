@@ -1,0 +1,6 @@
+{
+  "name": "AnimeVault",
+  "description": "An elegant, interactive anime explorer, personalized watchlist, and AI-powered recommendation Sensei.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
